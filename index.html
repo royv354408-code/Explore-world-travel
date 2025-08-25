@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Explore World Travel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <h1 class="logo">Explore World</h1>
+      <nav>
+        <ul>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <h2>Your Journey Begins Here</h2>
+      <p>Find your perfect travel destination and book an unforgettable trip today!</p>
+      <a href="#packages" class="btn">Explore Packages</a>
+    </div>
+  </section>
+
+  <section id="destinations" class="destinations container">
+    <h3>Popular Destinations</h3>
+    <div class="dest-grid">
+      <article class="destination-card">
+        <img src="paris image.jpg" alt="Paris Eiffel Tower" />
+        <h4>Paris, France</h4>
+        <p>The city of lights, romance, and incredible history awaits you.</p>
+      </article>
+      <article class="destination-card">
+        <img src="new-york img.avif" alt="New York City Skyline" />
+        <h4>New York, USA</h4>
+        <p>Discover iconic landmarks, excellent food, and endless entertainment.</p>
+      </article>
+      <article class="destination-card">
+        <img src="india img.webp" alt="Paris Eiffel Tower" />
+        <h4>India</h4>
+        <p>Rich culture, iconic landmarks like the Taj Mahal, diverse cuisine, and vibrant festivals.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="packages" class="packages container">
+    <h3>Featured Packages</h3>
+    <div class="packages-grid">
+      <article class="package-card">
+        <h4>Bali Beach Getaway</h4>
+        <ul>
+          <li>5 Days / 4 Nights</li>
+          <li>Luxury Resorts</li>
+          <li>Guided Tours & Activities</li>
+          <li>From $899</li>
+        </ul>
+        <a href="#contact" class="btn btn-secondary">Book Now</a>
+      </article>
+      <article class="package-card">
+        <h4>Paris Cultural Tour</h4>
+        <ul>
+          <li>7 Days / 6 Nights</li>
+          <li>3-Star Hotels</li>
+          <li>Museum Pass & City Tours</li>
+          <li>From $1200</li>
+        </ul>
+        <a href="#contact" class="btn btn-secondary">Book Now</a>
+      </article>
+      <article class="package-card">
+        <h4>NYC Explorer</h4>
+        <ul>
+          <li>4 Days / 3 Nights</li>
+          <li>Downtown Hotel Stay</li>
+          <li>Broadway & Museum Tickets</li>
+          <li>From $750</li>
+        </ul>
+        <a href="#contact" class="btn btn-secondary">Book Now</a>
+      </article>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="container">
+      <h3>Contact Us</h3>
+      <p>Email: travel@exploreworld.com | Phone: +91 000000000 </p>
+      <p>&copy; 2025 Explore World Travel. All rights reserved.</p>
+    </div>
+  </footer>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  .container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px; /* ensures some breathing space on small screens */
+}
+
+.dest-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+@media(max-width:700px) {
+  .hero-content h2 {
+    font-size: 2.2rem;
+  }
+  .booking {
+    margin: -50px 20px 60px;
+    flex-direction: column;
+  }img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+}
+
+
+</body>
+</html>
